@@ -1,8 +1,14 @@
 # Información sobre WebSockets y WebRTC para implementar videollamadas
 
-**Librería para Webrtc:**
+**Librería para Websockets**
 
-PeerJs:
+Socket.io
+
+- [https://socket.io/ ](https://socket.io/)
+
+**Librería para Webrtc**
+
+PeerJs
 
 - [https://peerjs.com/ ](https://peerjs.com/)
 - [https://github.com/peers/peerjs ](https://github.com/peers/peerjs)
